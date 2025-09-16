@@ -1,0 +1,172 @@
+Skill Name,Resource Name,Resource Type,Source,URL
+Python,Python for Everybody,video,"Coursera, University of Michigan",https://www.coursera.org/specializations/python
+Python,Google's Python Class,video,Google for Developers,https://developers.google.com/edu/python
+Python,Learn Python 3,Reading,Codecademy,https://www.codecademy.com/learn/learn-python-3
+Python,Corey Schafer's Tutorials,video,YouTube,(https://www.youtube.com/c/CoreySchafer)
+Python,Python Beginner's Guide,Reading,Python.org,https://docs.python.org/3/tutorial/
+Git & GitHub,Introduction to Git and GitHub,video,Coursera,https://www.coursera.org/learn/introduction-git-github
+Git & GitHub,Git Handbook,Reading,GitHub Guides,[https://guides.github.com/introduction/git-handbook/]
+Git & GitHub,Git: Become an Expert,video,Udemy,https://www.udemy.com/course/git-expert-4-hours/
+Data Structures & Algorithms,Grokking Algorithms,Reading,Grokking Algorithms,https://www.manning.com/books/grokking-algorithms
+Data Structures & Algorithms,Introduction to Algorithms,Reading,MIT Press,https://mitpress.mit.edu/books/introduction-algorithms-third-edition
+Data Structures & Algorithms,Data Structures - Full Course,video,freeCodeCamp.org,(https://www.youtube.com/watch?v=RBSGZ-i9u4Y)
+Data Structures & Algorithms,Leetcode,Reading,Leetcode,https://leetcode.com/
+Agile & Scrum,Scrum Fundamentals Certified,video,SCRUMstudy,https://www.scrumstudy.com/freeresources
+Agile & Scrum,Free Agile Scrum Training,video,Master of Project Academy,https://masterofproject.com/p/agile-scrum-overview-agile-scrum-certification-info
+SQL,SQL for Data Science,video,"Coursera, University of California, Davis",https://www.coursera.org/learn/sql-for-data-science
+SQL,SQL for Data Science Course,video,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/sql-for-data-science
+Pandas & NumPy,Introduction to NumPy & Pandas,Reading,Dataquest,https://www.dataquest.io/tutorial/numpy-and-pandas-for-data-analysis/
+Pandas & NumPy,NumPy Quickstart Tutorial,Reading,NumPy.org,https://numpy.org/doc/stable/user/quickstart.html
+Tableau,Data Visualization & Analytics,video,"Coursera, University of Colorado Boulder",https://www.coursera.org/specializations/data-visualization-analytics-tableau
+Tableau,Getting Started with Tableau,video,Tableau,https://www.tableau.com/learn/training
+Power BI,Power BI Fundamentals,video,Microsoft Learn,https://learn.microsoft.com/en-us/power-bi/fundamentals/service-get-started
+Power BI,Training for Power BI,video,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+D3.js,D3.js Basic Tutorial,video,"VRWiki, Brown University",https://www.vrwiki.cs.brown.edu/vr-visualization-software/d3-js-basic-tutorial
+D3.js,D3.js Documentation,Reading,D3.js.org,https://d3js.org/
+TensorFlow,Introduction to TensorFlow,video,TensorFlow.org,https://www.tensorflow.org/learn
+TensorFlow,Machine Learning Crash Course,video,Google for Developers,https://developers.google.com/machine-learning/crash-course/
+PyTorch,PyTorch Tutorials,video,"YouTube, Aladdin Persson",https://www.youtube.com/playlist?list=PLhhyoLH6IjfxeoooqP9rhU3HJIAVAJ3Vz
+PyTorch,PyTorch Tutorial,Reading,"GitHub, Yunjey",https://github.com/yunjey/pytorch-tutorial
+Kotlin,Programming Fundamentals in Kotlin,video,"Coursera, Meta",https://www.coursera.org/learn/programming-fundamentals-kotlin
+Kotlin,Learn Kotlin,Reading,Codecademy,https://www.codecademy.com/learn/learn-kotlin
+React Native,Learn React Native,Reading,Codecademy,https://www.codecademy.com/learn/learn-react-native
+React Native,React Native for Beginners,video,Udemy,https://www.udemy.com/course/react-native-tutorial/
+Web3.js,Master Web3js Library,video,Udemy,https://www.udemy.com/course/ethereum-web3js/
+Web3.js,Web3.js Intro,Reading,Dapp University,https://www.dappuniversity.com/articles/web3-js-intro
+Web3.js,Web3.js Documentation,Reading,Web3js.readthedocs.io,https://web3js.readthedocs.io/en/v1.10.0/getting-started.html
+Ethical Hacking,Ethical Hacking Essentials,video,EC-Council CodeRed,https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/
+Ethical Hacking,Free Ethical Hacker Training,video,Master of Project Academy,https://masterofproject.com/p/ethical-hacking-overview
+Network Security,Network Fundamentals,video,Cybrary,https://www.cybrary.it/course/network-fundamentals
+Network Security,Network Defense Essentials,video,EC-Council CodeRed,https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/
+Cloud Security,Cloud Security Basics,video,Coursera,https://www.coursera.org/learn/cloud-security-basics
+Cloud Security,Cloud Security Essentials,Reading,SANS Institute,https://www.sans.org/cyber-security-courses/cloud-security-essentials/
+IAM,Identity and Access Management,Reading,Microsoft Learn,https://learn.microsoft.com/en-us/entra/fundamentals/introduction-identity-access-management
+IAM,What is Identity and Access Management?,Reading,Auth0,https://auth0.com/docs/get-started/identity-fundamentals/identity-and-access-management
+AWS,AWS Educate,video,AWS,https://aws.amazon.com/education/awseducate/
+Azure,Microsoft Azure Essentials,video,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/azure-course
+Azure,Free Azure Certification,video,Intellipaat,https://intellipaat.com/academy/course/free-microsoft-azure-certification-course/
+CI/CD,Introduction to CI/CD,video,Coursera,https://www.coursera.org/learn/continuous-integration-and-continuous-delivery-ci-cd
+CI/CD,FREE CI/CD Pipeline Course,video,Udemy,https://www.udemy.com/course/free-cicd-pipeline-devops/
+Docker & Kubernetes,Introduction to Kubernetes,video,"edX, The Linux Foundation",https://www.edx.org/course/introduction-to-kubernetes
+Docker & Kubernetes,Free Kubernetes Courses,video,Great Learning,https://www.mygreatlearning.com/kubernetes/free-courses
+User Research,User Research Methods,video,Interaction Design Foundation,https://www.interaction-design.org/courses/user-research-methods-and-best-practices
+User Research,The Ultimate Guide to UX Research Methods,Reading,dscout,https://www.dscout.com/people-nerds/ultimate-guide-ux-research-methods
+Figma & Sketch,Figma Design for Beginners,video,Figma Learn,(https://help.figma.com/hc/en-us/sections/30880632542743-Figma-Design-for-beginners)
+Figma & Sketch,Introduction to Figma,Reading,Designlab,https://designlab.com/figma-101-course/introduction-to-figma
+Blockchain Protocols,Learn Ethereum Development (Free Course),video,Alchemy U,https://www.google.com/search?q=https://university.alchemy.com/
+Blockchain Protocols,Creating an Ethereum Blockchain with Solidity,video,Alison,https://alison.com/
+Blockchain Protocols,Online Blockchain Masterclass,video,CFTE,https://courses.cfte.education/free-online-blockchain-masterclass/
+Blockchain Protocols,How to Get Into Blockchain,video,"University of Leeds, Coursera",https://www.coursera.org/learn/how-to-get-into-blockchain
+Smart Contracts (Solidity),Solidity Tutorial,Reading,RareSkills,https://rareskills.io/learn-solidity
+Smart Contracts (Solidity),Solidity Tutorial,Reading,Dapp University,https://www.dappuniversity.com/articles/web3-js-intro
+Cryptography,Cryptography & Cryptanalysis,video,Khan Academy,[https://www.khanacademy.org/computing/computer-science/cryptography]
+Cryptography,A Layman's Guide to Cryptography,Reading,Auth0,[https://auth0.com/blog/a-laymans-guide-to-cryptography-on-the-web/]
+Distributed Systems,Distributed Systems Course,video,Distributed Systems Course,https://www.distributedsystemscourse.com/
+Distributed Systems,The Bits and Bytes of Computer Networking,video,"Google, Coursera",https://www.coursera.org/learn/computer-networking?specialization=google-it-support
+Front-End Development,The Ultimate Guide to Frontend Development,Reading,GeeksforGeeks,[https://www.geeksforgeeks.org/frontend-developer-skills/]
+Front-End Development,Learn React Native,video,Codecademy,https://www.codecademy.com/learn/learn-react-native
+Security,Cybersecurity Fundamentals,video,freeCodeCamp.org,https://www.freecodecamp.org/news/tag/cybersecurity/
+Security,Ethical Hacking Essentials,video,EC-Council CodeRed,https://www.eccouncil.org/
+Memory Management,Memory Management in C/C++,Reading,GeeksforGeeks,[https://www.geeksforgeeks.org/memory-management-in-c/]
+Problem-Solving,Problem Solving Practice,video,HackerRank,[https://www.hackerrank.com/domains/tutorials/10-days-of-javascript]
+Analytical Thinking,Analytical Thinking and Creative Problem-Solving,video,Coursera,[https://www.coursera.org/learn/analytical-thinking]
+Teamwork,Collaborative Teamwork,Reading,Mind Tools,https://www.mindtools.com/
+Statistical Analysis,Statistics with Python,video,"IBM, Coursera",[https://www.coursera.org/learn/python-for-data-science-and-ai]
+Machine Learning,Machine Learning Crash Course,video,Google,[https://developers.google.com/machine-learning/crash-course]
+Data Visualization,Data Visualization with Tableau,video,"University of California, Davis, Coursera",[https://www.coursera.org/specializations/data-visualization-with-tableau]
+Data Wrangling,"Data Wrangling, Analysis, and Visualization",video,"Coursera, Johns Hopkins University",[https://www.coursera.org/specializations/data-wrangling-analysis-visualization]
+Business Acumen,Business Acumen for Managers,video,"Coursera, University of Pennsylvania",[https://www.coursera.org/learn/business-acumen-for-managers]
+Cloud Computing,Introduction to Cloud Computing,video,Great Learning,[https://www.mygreatlearning.com/academy/learn-for-free/courses/introduction-to-cloud-computing]
+Deep Learning,Deep Learning Specialization,video,"deeplearning.ai, Coursera",[https://www.coursera.org/specializations/deep-learning]
+Mathematical Foundations,Linear Algebra,video,Khan Academy,[https://www.khanacademy.org/math/linear-algebra]
+Mathematical Foundations,Calculus 1,video,Khan Academy,[https://www.khanacademy.org/math/calculus-1]
+AI Platforms,Machine Learning on AWS,video,AWS,[https://aws.amazon.com/machine-learning/learn/]
+MLOps,Introduction to MLOps,video,"Google Cloud, Coursera",[https://www.coursera.org/learn/mlops-fundamentals]
+MLOps,MLOps Community,Reading,mlops.community,[https://mlops.community/]
+AI Ethics,AI Ethics and Society,video,"Coursera, Stanford Online",[https://www.coursera.org/learn/ai-ethics-and-society]
+Computational Linguistics,Computational Linguistics,video,"Coursera, University of Washington",[https://www.coursera.org/specializations/computational-linguistics]
+Natural Language Processing,Natural Language Processing,video,"Coursera, Stanford University",[https://www.coursera.org/specializations/natural-language-processing]
+Data Engineering,Data Engineering on Google Cloud Platform,video,"Google Cloud, Coursera",[https://www.coursera.org/specializations/data-engineering-on-google-cloud]
+Linguistic Intuition,The Linguistics of Natural Language Processing,Reading,Analytics Vidhya,[https://www.analyticsvidhya.com/blog/2021/08/the-linguistics-of-natural-language-processing/]
+CI/CD,Introduction to CI/CD,video,Coursera,[https://www.coursera.org/learn/continuous-integration-and-continuous-delivery-ci-cd]
+CI/CD,FREE CI/CD Pipeline Course,video,Udemy,[https://www.udemy.com/course/free-cicd-pipeline-devops/]
+Infrastructure as Code (IaC),Infrastructure as Code,Reading,Martin Fowler,[https://martinfowler.com/bliki/InfrastructureAsCode.html]
+Containerization (Docker & Kubernetes),Introduction to Kubernetes,video,"edX, The Linux Foundation",[https://www.edx.org/course/introduction-to-kubernetes]
+Containerization (Docker & Kubernetes),Free Kubernetes Courses,video,Great Learning,[https://www.mygreatlearning.com/kubernetes/free-courses]
+Scripting & Automation,Automate the Boring Stuff with Python,video,Automate the Boring Stuff,[https://automatetheboringstuff.com/]
+Monitoring & Logging,Monitoring & Logging,video,Coursera,[https://www.coursera.org/learn/monitoring-and-logging]
+Communication,Communication Skills for Engineers,video,Coursera,[https://www.coursera.org/learn/communication-skills-for-engineers]
+Continuous Learning,The Learn to Learn Course,video,Coursera,[https://www.coursera.org/learn/learning-how-to-learn]
+Networking Concepts,Network Fundamentals,video,Cybrary,[https://www.cybrary.it/course/network-fundamentals]
+Cloud Security Concepts,Cloud Security Basics,video,Coursera,[https://www.coursera.org/learn/cloud-security-basics]
+Cloud Security Concepts,Cloud Security Essentials,Reading,SANS Institute,[https://www.sans.org/cyber-security-courses/cloud-security-essentials/]
+Leadership,Leadership and Management,video,"Coursera, University of Illinois",[https://www.coursera.org/specializations/leadership-management]
+Business Expertise,Business Analytics for Business,video,"Coursera, University of Pennsylvania",[https://www.coursera.org/learn/wharton-business-analytics]
+Change Management,Change Management 101,Reading,Forbes,[https://www.forbes.com/sites/forbescoachingcouncil/2021/03/12/change-management-101-a-guide-for-leaders/]
+User Research,User Research Methods,video,Interaction Design Foundation,[https://www.interaction-design.org/courses/user-research-methods-and-best-practices]
+User Research,The Ultimate Guide to UX Research Methods,Reading,dscout,[https://www.dscout.com/people-nerds/ultimate-guide-ux-research-methods]
+Wireframing,Wireframing & Prototyping,video,Udemy,[https://www.udemy.com/course/learn-wireframing-and-prototyping/]
+Prototyping,Prototyping for UI/UX,video,"Coursera, CalArts",[https://www.coursera.org/learn/prototyping]
+Visual Design,Visual Elements of User Interface Design,video,"Coursera, CalArts",[https://www.coursera.org/learn/visual-elements-of-user-interface-design]
+Responsive Design,Responsive Web Design,video,freeCodeCamp.org,[https://www.freecodecamp.org/learn/responsive-web-design]
+Interaction Design,Interaction Design,video,"Coursera, University of California, San Diego",[https://www.coursera.org/specializations/interaction-design]
+Figma & Sketch,Figma Design for Beginners,video,Figma Learn,https://www.google.com/search?q=https://help.figma.com/hc/en-us/articles/360049449013-Figma-Design-for-beginners
+Figma & Sketch,Introduction to Figma,Reading,Designlab,[https://designlab.com/figma-101-course/introduction-to-figma]
+Empathy,Empathy and the User Experience,Reading,Nielsen Norman Group,[https://www.nngroup.com/articles/empathy-and-ux/]
+Market Research,Market Research and Consumer Behavior,video,"Coursera, IE Business School",[https://www.coursera.org/learn/market-research]
+UX Knowledge,UX Fundamentals,video,"Google, Coursera",[https://www.coursera.org/learn/google-ux-design-fundamentals]
+Time Management,Time Management for Personal & Professional Productivity,video,"Coursera, University of California, Irvine",[https://www.coursera.org/learn/time-management-for-personal-and-professional-productivity]
+Flexibility,Adaptability and Flexibility,Reading,The Balance Careers,[https://www.thebalancecareers.com/adaptability-and-flexibility-skills-2059638]
+Swift,Swift for Beginners,video,Apple,[https://developer.apple.com/swift/resources/]
+Cross-Platform Frameworks,Flutter Development,video,freeCodeCamp.org,[https://www.freecodecamp.org/learn/flutter-development]
+Mobile UI/UX,Mobile User Experience (UX) Design,video,"Coursera, University of Minnesota",[https://www.coursera.org/specializations/mobile-user-experience-design]
+Backend Computing,Backend Development,video,freeCodeCamp.org,[https://www.freecodecamp.org/learn/back-end-development-and-apis]
+Software Testing,Software Testing and Automation,video,"Coursera, University of Minnesota",[https://www.coursera.org/specializations/software-testing]
+Test Plans,Writing a Software Test Plan,Reading,GeeksforGeeks,[https://www.geeksforgeeks.org/software-testing-how-to-write-a-test-plan/]
+Debugging,Debugging and Testing,video,"Coursera, University of California, San Diego",[https://www.coursera.org/learn/debugging-and-testing]
+Programming,Programming for Everybody (Getting Started with Python),video,"Coursera, University of Michigan",[https://www.coursera.org/learn/python]
+Critical Thinking,Critical Thinking Skills,video,"Coursera, University of California, Davis",[https://www.coursera.org/learn/critical-thinking]
+Attention to Detail,How to Improve Attention to Detail,Reading,Indeed Career Guide,[https://www.indeed.com/career-advice/career-development/how-to-improve-attention-to-detail]
+The Big Picture,Strategic Thinking and Execution,video,"Coursera, University of Pennsylvania",[https://www.coursera.org/learn/strategic-thinking]
+Data Management,Data Management and Visualization,video,"Coursera, University of California, Davis",[https://www.coursera.org/specializations/data-management-visualization]
+NoSQL,NoSQL Databases,video,Coursera,[https://www.coursera.org/learn/nosql-databases]
+Big Data Frameworks,Big Data Essentials,video,"Coursera, IBM",[https://www.coursera.org/learn/big-data-essentials]
+Cloud Infrastructure,Cloud Infrastructure Essentials,video,"Coursera, Google Cloud",[https://www.coursera.org/learn/cloud-infrastructure-essentials]
+ETL Pipelines,ETL Pipelines with Python and Apache Spark,video,"Coursera, IBM",[https://www.coursera.org/learn/etl-pipelines]
+Automation,Automation with Python,video,"Coursera, Google",[https://www.coursera.org/learn/automation-with-python]
+Data Modeling,Data Modeling Fundamentals,video,"Coursera, IBM",[https://www.coursera.org/learn/data-modeling-fundamentals]
+Software Engineering Principles,Introduction to Software Engineering,video,"Coursera, University of British Columbia",[https://www.coursera.org/learn/introduction-to-software-engineering]
+Ethical Hacking,Ethical Hacking Essentials,video,EC-Council CodeRed,[https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/]
+Hardware Configuration,CompTIA A+ Certification Prep,video,Cybrary,[https://www.cybrary.it/course/comptia-a-plus]
+Firewalls,Network Security with Firewalls,video,"Coursera, University of Maryland",[https://www.coursera.org/learn/network-security]
+Network Optimization,Network Optimization,video,"Coursera, University of Illinois",[https://www.coursera.org/learn/network-optimization]
+Network Architecture,Network Architecture Fundamentals,video,"Coursera, University of Illinois",[https://www.coursera.org/learn/network-architecture-fundamentals]
+Troubleshooting,IT Support Fundamentals,video,"Coursera, Google",[https://www.coursera.org/learn/it-support-fundamentals]
+System Administration,Linux System Administration,video,"Coursera, University of Colorado Boulder",[https://www.coursera.org/learn/linux-system-administration]
+IAM,Identity and Access Management,Reading,Microsoft Learn,[https://learn.microsoft.com/en-us/entra/fundamentals/introduction-identity-access-management]
+IAM,What is Identity and Access Management?,Reading,Auth0,[https://auth0.com/docs/get-started/identity-fundamentals/identity-and-access-management]
+Threat Modeling,Threat Modeling,video,"Coursera, University of Maryland",[https://www.coursera.org/learn/threat-modeling]
+Compliance,Information Security and Privacy,video,"Coursera, University of Washington",[https://www.coursera.org/learn/information-security-and-privacy]
+Cloud Auditing,Cloud Computing and Security Auditing,video,"Coursera, University of Washington",[https://www.coursera.org/learn/cloud-computing-security-auditing]
+Vulnerability Assessment,Vulnerability Assessment and Penetration Testing,video,"Coursera, University of Michigan",[https://www.coursera.org/learn/vulnerability-assessment]
+Data Privacy,Data Privacy and Security,video,"Coursera, University of Washington",[https://www.coursera.org/learn/data-privacy-and-security]
+C#,C# Fundamentals for Absolute Beginners,video,Microsoft Learn,[https://learn.microsoft.com/en-us/shows/c-sharp-fundamentals-for-absolute-beginners]
+3D Modeling & Animation,Intro to 3D Modeling,video,Blender,[https://www.blender.org/support/tutorials/]
+Game Development,Introduction to Game Development,video,"Coursera, Michigan State University",[https://www.coursera.org/learn/game-development-introduction]
+Graphics Rendering,Real-Time Graphics Rendering,video,"Coursera, University of Pennsylvania",[https://www.coursera.org/learn/graphics-rendering]
+User-Centric Mindset,Human-Centered Design,video,"Coursera, University of California, San Diego",[https://www.coursera.org/learn/human-centered-design]
+Enterprise Computing,Linux Essentials for System Administrators,video,"Coursera, The Linux Foundation",[https://www.coursera.org/learn/linux-essentials]
+DevOps,TechWorld with Nana,video,Youtube,https://www.youtube.com/@TechWorldwithNana
+DevOps,FreeCodeCamp,video,Youtube,https://www.youtube.com/c/freecodecamp
+APIs & Web Services,APIs for Beginners,video,Youtube,https://www.youtube.com/watch%3Fv%3DGZv_Y1J2w2k
+APIs & Web Services,The Net Ninja,video,Youtube,https://www.youtube.com/c/TheNetNinja
+APIs & Web Services,RESTful API Tutorial,Reading,REST API Tutorial,http://www.restapitutorial.com/
+Networking (TCP/IP),Networking Fundamentals,video,"Coursera,Google",https://www.coursera.org/learn/computer-networking
+Networking (TCP/IP),Computer Network Tutorial,Reading,GeeksforGeeks,https://www.geeksforgeeks.org/computer-networks/computer-network-tutorials/
+Networking (TCP/IP),Internet Protocol Suite,Reading,Wikipedia,https://en.wikipedia.org/wiki/Internet_protocol_suite
+Cisco IOS,Cisco Networking Academy,video,Cisco Networking Academy,https://www.netacad.com/courses/networking-basics
+Cisco IOS,NetworkLessons,Reading,NetworkLessons,https://networklessons.com/
+Operating Systems,Operating Systems and You: Becoming a Power User,video,"Google, Coursera",https://www.coursera.org/learn/os-power-user
+Operating Systems,Operating Systems Full Course,video,Youtube,https://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p
+Operating Systems,Operating Systems: Three Easy Pieces,Reading,University of Wisconsin-Madison,https://pages.cs.wisc.edu/~remzi/OSTEP/
+Operating Systems,Operating System Tutorial,Reading,GeeksforGeeks,https://www.geeksforgeeks.org/operating-systems/
