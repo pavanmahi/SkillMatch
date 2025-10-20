@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import './App.css';
 import styles from './styles.module.css';
 import MainFunctionality from './components/MainFunctionality';
-import SkillAnalysisDashboard from './components/dashboard/SkillAnalysisDashboard';
 import UnifiedSkillDashboard from './components/dashboard/unifiedSkillDashboard';
 import PageTransition from './components/animations/PageTransition';
 import Contact from './components/Contact';

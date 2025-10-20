@@ -60,6 +60,37 @@ To set up and run the SkillMatch project, follow these steps:
 
 Once both the backend and frontend servers are running, open your web browser and navigate to the address provided by the frontend development server (usually `http://localhost:3000`).
 
+## Deployment
+
+To deploy the application, follow these steps:
+
+### Frontend Deployment
+
+1. Navigate to the `frontend/` directory:
+   ```bash
+   cd frontend
+   ```
+2. Build the optimized production assets:
+   ```bash
+   npm run build
+   ```
+3. The `build` folder is now ready to be deployed. You can serve it with a static server, for example, using `serve`:
+   ```bash
+   npm install -g serve
+   serve -s build
+   ```
+
+### Backend Deployment
+
+1. Ensure all required Python dependencies are installed:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. The backend can be deployed using a WSGI server (e.g., Gunicorn for production) or directly run if it's a simple script:
+   ```bash
+   python pipeline.py # Or your production entry point
+   ```
+
 ## Usage
 
 1. Upload your resume (PDF or DOCX format).
