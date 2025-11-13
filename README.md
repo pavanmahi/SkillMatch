@@ -2,6 +2,8 @@
 
 This project provides a skill matching and analysis tool designed to help users identify their skill gaps based on job requirements and suggest relevant learning resources. It leverages Google Gemini AI for detailed analysis of resumes and job descriptions. The system recommends missing skill courses with direct links to learning platforms, and it comprises a Python-based backend for robust skill extraction, analysis, and recommendation, and a React frontend for an intuitive user experience and data visualization.
 
+🔗 **Live Demo:** [Agri Intel Soil Classifier](https://skillmatch-s5yi.onrender.com)
+
 ## Project Structure
 
 The project is organized into the following main directories:
